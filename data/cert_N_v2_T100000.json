@@ -1,0 +1,31 @@
+{
+ "T": 100000.0,
+ "nv": 100000,
+ "nh": 5000,
+ "N_ball": "[138069.0000000000000000000000000000000 +/- 1.42e-32]",
+ "N_lower": "[138068.99999999999999999999999999999999 +/- 4.64e-33]",
+ "N_upper": "[138069.00000000000000000000000000000001 +/- 1.56e-33]",
+ "N_mid_float_for_reference": 138069.0,
+ "N_rad_float_for_reference": 1.2633057349247806e-32,
+ "judge": {
+  "n": 138069,
+  "inside": true,
+  "n_minus_1_outside": true,
+  "n_plus_1_outside": true,
+  "unique": true,
+  "dist_ball": "[+/- 1.42e-32]"
+ },
+ "theta_rad": "[3.6345251891107426851540746958384849711e-33 +/- 1.31e-72]",
+ "arg_rad_v": "[6.8927879526702140477330330344557148215e-34 +/- 1.54e-72]",
+ "arg_rad_h": "[3.0261668280236025254864640752412700732e-32 +/- 4.23e-70]",
+ "vertical_max_step_ub": 0.4605891930121014,
+ "vertical_step_ok": true,
+ "horizontal_max_step_ub": 0.0008281366016395263,
+ "horizontal_step_ok": true,
+ "horiz_min_abs_lower": 1.1911864079973786,
+ "horiz_min_abs_at": 1.99985,
+ "horiz_fail_segments": 0,
+ "horiz_segments_total": 5000,
+ "horiz_cover_ok": true,
+ "note": "float \u5b57\u6bb5\u4ec5\u53c2\u8003\uff1b\u5224\u636e\u4e0e\u534a\u5f84\u4ee5 arb \u5b57\u7b26\u4e32\u4e3a\u51c6"
+}
