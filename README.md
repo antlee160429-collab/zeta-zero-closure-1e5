@@ -61,9 +61,13 @@ python3 scripts/cert_box.py 100000 0.05 8          # 算坏的一档，只留着
 ## 文件
 
 ```
-STATUS.md  唯一口径（状态、读数、三条不许写）
+STATUS.md  唯一口径（状态、读数、四条口径、三条不许写）
 README.md  定位与复跑（本文件，不写数）
-docs/      家底册快照：39 夹紧·16000 以内 · 40 十万以内闭合 · 41 双谱间距
-scripts/   cert_N_v2 区间证书、cert_box 线外辐角，其余复跑脚本
-data/      全部 JSON 读数
+scripts/   cert_N_v2 区间证书 · cert_box 线外辐角 · cert_full100k 全窗验号
+           cert_t38 万六窗口 · gapscan 缺口定位 · verify_table 表点真伪
+           crit_points ζ′ 旁证
+data/      只放支撑当前口径的读数：三档区间证书、线外合格三档、全窗证书、
+           22 颗补点坐标、ζ′ 零点
 ```
+
+仓库只留上面这些。旧版脚本、被取代的中间读数、重复的册子快照都删掉了——册子正本在家底，要看家底即可。
