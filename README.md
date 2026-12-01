@@ -51,7 +51,7 @@ python3 scripts/cert_full100k.py                   # 全窗口验号，约 60 s
 python3 scripts/verify_table.py                    # 表点真伪
 python3 scripts/gapscan.py                         # 11 段 scan = table + 2
 python3 scripts/cert_box.py 10000 0.05 8           # 线外辐角，合格档
-python3 scripts/cert_box.py 100000 0.05 8          # 伪影档，仅作留痕
+python3 scripts/cert_box.py 100000 0.05 8          # 算坏的一档，只留着备查
 ```
 
 需要完整零点表（`zeros_rs_step005.npy`，16,615,633 点，步长 0.005）时请来信。
